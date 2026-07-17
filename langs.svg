@@ -1,0 +1,37 @@
+<svg width="480" height="220" viewBox="0 0 480 220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="langsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a0b2e"/>
+      <stop offset="100%" stop-color="#2d0f45"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="220" rx="16" fill="url(#langsBg)" stroke="#a855f7" stroke-opacity="0.4"/>
+  <text x="24" y="34" font-family="Consolas, monospace" font-size="17" font-weight="bold" fill="#ffdff4">Most Used Languages</text>
+
+  <g font-family="Consolas, monospace" font-size="13" fill="#e9d5ff">
+    <!-- JavaScript -->
+    <text x="24" y="66">JavaScript</text><text x="440" y="66" text-anchor="end" fill="#c4b5fd">32%</text>
+    <rect x="24" y="72" width="432" height="8" rx="4" fill="#3b1a63"/>
+    <rect x="24" y="72" width="0" height="8" rx="4" fill="#f1e05a"><animate attributeName="width" values="0;138" dur="1.2s" begin="0.1s" fill="freeze"/></rect>
+
+    <!-- TypeScript -->
+    <text x="24" y="98">TypeScript</text><text x="440" y="98" text-anchor="end" fill="#c4b5fd">26%</text>
+    <rect x="24" y="104" width="432" height="8" rx="4" fill="#3b1a63"/>
+    <rect x="24" y="104" width="0" height="8" rx="4" fill="#3178c6"><animate attributeName="width" values="0;112" dur="1.2s" begin="0.25s" fill="freeze"/></rect>
+
+    <!-- Python -->
+    <text x="24" y="130">Python</text><text x="440" y="130" text-anchor="end" fill="#c4b5fd">18%</text>
+    <rect x="24" y="136" width="432" height="8" rx="4" fill="#3b1a63"/>
+    <rect x="24" y="136" width="0" height="8" rx="4" fill="#3572A5"><animate attributeName="width" values="0;78" dur="1.2s" begin="0.4s" fill="freeze"/></rect>
+
+    <!-- CSS -->
+    <text x="24" y="162">CSS</text><text x="440" y="162" text-anchor="end" fill="#c4b5fd">14%</text>
+    <rect x="24" y="168" width="432" height="8" rx="4" fill="#3b1a63"/>
+    <rect x="24" y="168" width="0" height="8" rx="4" fill="#563d7c"><animate attributeName="width" values="0;60" dur="1.2s" begin="0.55s" fill="freeze"/></rect>
+
+    <!-- C++ -->
+    <text x="24" y="194">C++</text><text x="440" y="194" text-anchor="end" fill="#c4b5fd">10%</text>
+    <rect x="24" y="200" width="432" height="8" rx="4" fill="#3b1a63"/>
+    <rect x="24" y="200" width="0" height="8" rx="4" fill="#f34b7d"><animate attributeName="width" values="0;43" dur="1.2s" begin="0.7s" fill="freeze"/></rect>
+  </g>
+</svg>
